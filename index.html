@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BirthdayGarden</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #fff8f1;
+        --card: rgba(255, 255, 255, 0.9);
+        --ink: #3b3450;
+        --muted: #6f6a80;
+        --pink: #ef6aa7;
+        --gold: #f7bb42;
+        --mint: #7ad5b0;
+        --line: rgba(59, 52, 80, 0.1);
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "PingFang SC", "Helvetica Neue", sans-serif;
+        background:
+          radial-gradient(circle at top left, rgba(255, 255, 255, 0.9), transparent 34%),
+          linear-gradient(135deg, #fff5ed 0%, #ffe8ef 50%, #eefaff 100%);
+        color: var(--ink);
+        line-height: 1.65;
+      }
+
+      main {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 48px 20px 80px;
+      }
+
+      .hero,
+      .section {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 32px;
+        backdrop-filter: blur(14px);
+        box-shadow: 0 24px 70px rgba(239, 106, 167, 0.08);
+      }
+
+      .hero {
+        padding: 36px 30px;
+      }
+
+      .section {
+        padding: 24px 24px 12px;
+        margin-top: 18px;
+      }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: rgba(239, 106, 167, 0.12);
+        color: var(--pink);
+        font-weight: 700;
+      }
+
+      h1,
+      h2 {
+        margin: 0 0 12px;
+        line-height: 1.12;
+      }
+
+      h1 { font-size: clamp(2.2rem, 4.4vw, 3.8rem); }
+      h2 { font-size: 1.35rem; }
+
+      .muted { color: var(--muted); }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin-top: 18px;
+      }
+
+      .pill {
+        padding: 18px;
+        border-radius: 24px;
+        background: rgba(255, 255, 255, 0.82);
+        border: 1px solid var(--line);
+      }
+
+      .pill strong {
+        display: block;
+        margin-bottom: 6px;
+      }
+
+      a {
+        color: var(--pink);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">BirthdayGarden</div>
+        <h1>把生日做成一份可以点开、听见、收藏的礼物</h1>
+        <p class="muted">
+          BirthdayGarden 是一款面向家庭场景的生日互动 app。
+          它把倒计时、祝福、吹蜡烛、小游戏和最终庆祝收进同一段柔软的旅程里。
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>体验亮点</h2>
+        <div class="grid">
+          <div class="pill">
+            <strong>仪式感</strong>
+            倒计时、生日歌、吹蜡烛和最终庆祝页，让生日这一天更像一份完整礼物。
+          </div>
+          <div class="pill">
+            <strong>被爱感</strong>
+            祝福文案、照片和真实录音，把爸妈的爱放到体验正中央。
+          </div>
+          <div class="pill">
+            <strong>参与感</strong>
+            颜色互动和愿望泡泡都为低龄孩子设计，节奏轻、反馈快、没有挫败感。
+          </div>
+          <div class="pill">
+            <strong>收集感</strong>
+            星星、贴纸和旅程进度一起沉淀成当天的生日纪念。
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>更多信息</h2>
+        <p>
+          隐私政策：<a href="privacy-policy.html">privacy-policy.html</a><br />
+          支持页面：<a href="support.html">support.html</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>

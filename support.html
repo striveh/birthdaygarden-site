@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>BirthdayGarden 支持</title>
+    <style>
+      :root {
+        color-scheme: light;
+        --bg: #fff8f2;
+        --card: rgba(255, 255, 255, 0.9);
+        --ink: #3b3450;
+        --muted: #6f6a80;
+        --pink: #ef6aa7;
+        --blue: #75b7ff;
+        --line: rgba(59, 52, 80, 0.1);
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "PingFang SC", "Helvetica Neue", sans-serif;
+        background:
+          radial-gradient(circle at top right, rgba(255, 255, 255, 0.88), transparent 34%),
+          linear-gradient(135deg, #fff4ec 0%, #ffe9ef 52%, #eef8ff 100%);
+        color: var(--ink);
+        line-height: 1.65;
+      }
+
+      main {
+        max-width: 860px;
+        margin: 0 auto;
+        padding: 48px 20px 72px;
+      }
+
+      .hero,
+      .section {
+        background: var(--card);
+        border: 1px solid var(--line);
+        border-radius: 28px;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 22px 60px rgba(117, 183, 255, 0.1);
+      }
+
+      .hero {
+        padding: 32px 28px;
+        margin-bottom: 18px;
+      }
+
+      .section {
+        padding: 24px 24px 10px;
+        margin-top: 18px;
+      }
+
+      h1,
+      h2 {
+        margin: 0 0 12px;
+        line-height: 1.15;
+      }
+
+      h1 { font-size: clamp(2rem, 4vw, 3.2rem); }
+      h2 { font-size: 1.25rem; }
+      p, li { font-size: 1rem; }
+
+      .eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 8px 12px;
+        border-radius: 999px;
+        background: rgba(117, 183, 255, 0.14);
+        color: var(--blue);
+        font-weight: 700;
+        letter-spacing: 0.02em;
+      }
+
+      .muted { color: var(--muted); }
+
+      ul {
+        padding-left: 20px;
+        margin-top: 10px;
+      }
+
+      a {
+        color: var(--pink);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.94em;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section class="hero">
+        <div class="eyebrow">BirthdayGarden 支持</div>
+        <h1>给家长和家人的帮助入口</h1>
+        <p class="muted">最后更新：2026-03-31</p>
+        <p>
+          如果你在使用 <strong>BirthdayGarden</strong> 时遇到问题，或希望反馈建议，
+          可以通过这页找到支持信息、常见排查建议，以及隐私说明入口。
+        </p>
+      </section>
+
+      <section class="section">
+        <h2>联系方式</h2>
+        <p>如果你遇到问题或希望反馈建议，可以通过下面的邮箱联系：</p>
+        <p><a href="mailto:wei.huangqingxi@gmail.com"><code>wei.huangqingxi@gmail.com</code></a></p>
+      </section>
+
+      <section class="section">
+        <h2>我们可以帮助你处理什么</h2>
+        <ul>
+          <li>app 无法启动或出现异常退出</li>
+          <li>录音、播放或删除录音遇到问题</li>
+          <li>照片选择或显示异常</li>
+          <li>生日资料修改后没有按预期显示</li>
+          <li>对产品体验的建议和反馈</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>常见排查建议</h2>
+        <ul>
+          <li>录音异常时，先确认麦克风权限，再回到家长设置重新录一段</li>
+          <li>照片异常时，先移除照片，再重新选择</li>
+          <li>内容显示不一致时，先检查家长设置是否已保存，然后完全退出 app 后重开</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <h2>隐私相关</h2>
+        <p>
+          当前版本中，孩子资料、照片、录音和进度默认仅保存在设备本地。
+          更多说明请查看 <a href="privacy-policy.html">隐私政策</a>。
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
